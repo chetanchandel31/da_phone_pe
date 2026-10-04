@@ -106,7 +106,7 @@ Visualizations are accompanied by short observations highlighting notable patter
 
 ## Tech Stack
 
-Python, Pandas, Matplotlib, Seaborn, Jupyter, [uv](https://github.com/astral-sh/uv), VS Code.
+Python, Pandas, Matplotlib, Seaborn, Jupyter, [uv](https://github.com/astral-sh/uv), VS-Code.
 
 ## Project structure
 ```bash
