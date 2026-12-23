@@ -1,7 +1,3 @@
-- percentage of null vals in cols
-- 4.2.1 (merge by district, merge by alt name instead of district, show unmerged districts from table 1)
-
-
 # PhonePe Data Analytics
 
 Analysis of PhonePe transaction data (Q1 2018 – Q2 2021) across Indian states and districts, combined with population demographics, covering transaction trends, device usage patterns, and demographic correlations.
